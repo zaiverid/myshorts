@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identitas Aplikasi -->
+    <string name="app_name">MyShorts</string>
+    <string name="app_tagline">Video pendek. Momen besar.</string>
+    <string name="app_version">Versi 1.0 Beta</string>
+
+    <!-- Autentikasi & Onboarding -->
+    <string name="auth_title">Selamat datang di MyShorts</string>
+    <string name="auth_subtitle">Buat, tonton, dan bagikan video vertikal pendek hingga 3 menit.</string>
+    <string name="auth_sign_in_google">Lanjutkan dengan Google</string>
+    <string name="auth_checking_session">Sedang masuk…</string>
+    <string name="auth_google_only_note">Wajib akun Google. Pengguna lama akan masuk otomatis.</string>
+    <string name="auth_error_generic">Gagal masuk dengan Google. Silakan coba lagi.</string>
+    <string name="auth_error_cancelled">Proses masuk dibatalkan. Ketuk untuk mencoba lagi.</string>
+    <string name="auth_error_suspended">Akun Anda telah ditangguhkan karena laporan komunitas.</string>
+    <string name="auth_logout">Keluar</string>
+    <string name="auth_logout_confirm">Keluar dari MyShorts?</string>
+
+    <string name="onboarding_title">Atur profil Anda</string>
+    <string name="onboarding_subtitle">Pilih username unik agar kreator dan teman dapat menemukan Anda.</string>
+    <string name="onboarding_username_label">Username</string>
+    <string name="onboarding_username_hint">mis. kreator_99</string>
+    <string name="onboarding_username_helper">3–20 karakter: huruf kecil, angka, atau garis bawah.</string>
+    <string name="onboarding_bio_label">Bio (opsional)</string>
+    <string name="onboarding_bio_hint">Ceritakan konten yang Anda bagikan…</string>
+    <string name="onboarding_pick_avatar">Pilih foto profil</string>
+    <string name="onboarding_complete_cta">Mulai menonton</string>
+    <string name="onboarding_username_taken">Username tersebut sudah dipakai.</string>
+    <string name="onboarding_username_invalid">Username harus 3–20 karakter (a–z, 0–9, _).</string>
+
+    <!-- Navigasi Bawah -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_search">Cari</string>
+    <string name="nav_upload">Unggah</string>
+    <string name="nav_messages">Pesan</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Feed Beranda & Pemutar Video -->
+    <string name="feed_tab_for_you">Untuk Anda</string>
+    <string name="feed_tab_following">Mengikuti</string>
+    <string name="feed_empty_title">Belum ada video pendek</string>
+    <string name="feed_empty_subtitle">Jadilah yang pertama membagikan video pendek atau ikuti kreator.</string>
+    <string name="feed_following_empty_title">Feed Mengikuti masih sepi</string>
+    <string name="feed_following_empty_subtitle">Ikuti kreator di Untuk Anda atau Cari untuk melihat video mereka di sini.</string>
+    <string name="feed_empty_cta">Unggah video</string>
+    <string name="feed_refresh">Muat ulang</string>
+    <string name="feed_sound_default">Suara asli</string>
+    <string name="player_mute">Bisukan audio</string>
+    <string name="player_unmute">Aktifkan audio</string>
+    <string name="player_play_pause">Putar atau jeda video</string>
+    <string name="player_error">Tidak dapat memutar video ini.</string>
+    <string name="offline_banner">Anda sedang offline. Menampilkan data cache.</string>
+
+    <!-- Aksi Video -->
+    <string name="action_like">Suka</string>
+    <string name="action_comment">Komentar</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_saved">Tersimpan</string>
+    <string name="action_report">Laporkan</string>
+    <string name="action_follow">Ikuti</string>
+    <string name="action_following">Mengikuti</string>
+    <string name="action_message">Pesan</string>
+    <string name="share_video_text">Tonton \"%1$s\" oleh @%2$s di MyShorts: %3$s</string>
+    <string name="share_link_copied">Tautan video disalin</string>
+    <string name="share_profile_text">Lihat profil @%1$s di MyShorts</string>
+
+    <!-- Unggah Video -->
+    <string name="upload_title_screen">Unggah Short</string>
+    <string name="upload_pick_video">Pilih video dari perangkat</string>
+    <string name="upload_change_video">Ganti video</string>
+    <string name="upload_rules_banner">Batas: Maks 3 menit (180 dtk) dan maks 500 MB. Video yang melebihi batas ditolak tanpa kompresi.</string>
+    <string name="upload_field_title">Judul</string>
+    <string name="upload_field_title_hint">Tambahkan judul menarik (maks 100 karakter)</string>
+    <string name="upload_field_description">Deskripsi</string>
+    <string name="upload_field_description_hint">Jelaskan video Anda atau tambahkan #tagar (maks 300 karakter)</string>
+    <string name="upload_field_sound">Suara / Musik (opsional)</string>
+    <string name="upload_field_sound_hint">mis. Beat Lo-Fi atau Suara asli</string>
+    <string name="upload_visibility_label">Visibilitas</string>
+    <string name="upload_visibility_public">Publik</string>
+    <string name="upload_visibility_private">Privat</string>
+    <string name="upload_submit">Terbitkan Short</string>
+    <string name="upload_progress">Mengunggah… %1$d%%</string>
+    <string name="upload_success">Video berhasil diterbitkan!</string>
+    <string name="upload_error_duration">Video melebihi batas 3 menit (180 dtk) (%1$d dtk).</string>
+    <string name="upload_error_size">Video melebihi batas ukuran 500 MB (%1$s).</string>
+    <string name="upload_error_empty_title">Silakan masukkan judul video.</string>
+    <string name="upload_error_no_video">Silakan pilih video terlebih dahulu.</string>
+    <string name="upload_error_storage">Unggahan gagal. Periksa koneksi dan konfigurasi Firebase Storage.</string>
+    <string name="upload_validating">Memvalidasi video &amp; membuat thumbnail…</string>
+    <string name="upload_duration_info">Durasi: %1$s • Ukuran: %2$s</string>
+
+    <!-- Komentar -->
+    <string name="comments_title">Komentar (%1$s)</string>
+    <string name="comments_empty">Belum ada komentar. Mulai percakapan sekarang.</string>
+    <string name="comments_hint">Tambahkan komentar (maks 500 karakter)…</string>
+    <string name="comments_reply_hint">Membalas @%1$s…</string>
+    <string name="comments_reply">Balas</string>
+    <string name="comments_cancel_reply">Batal balas</string>
+    <string name="comments_delete">Hapus</string>
+    <string name="comments_send">Kirim</string>
+    <string name="comments_deleted">Komentar dihapus</string>
+
+    <!-- Pencarian -->
+    <string name="search_hint">Cari video, #tagar, atau @pengguna</string>
+    <string name="search_recent">Pencarian terbaru</string>
+    <string name="search_clear_recent">Hapus semua</string>
+    <string name="search_tab_videos">Video</string>
+    <string name="search_tab_users">Pengguna</string>
+    <string name="search_empty_title">Temukan kreator &amp; video pendek</string>
+    <string name="search_empty_subtitle">Cari berdasarkan judul, tagar, atau username.</string>
+    <string name="search_no_results">Tidak ada hasil yang cocok.</string>
+
+    <!-- Pesan Langsung (DM) -->
+    <string name="messages_title">Pesan</string>
+    <string name="messages_search_hint">Cari percakapan…</string>
+    <string name="messages_empty_title">Belum ada pesan</string>
+    <string name="messages_empty_subtitle">Mulai obrolan pribadi dengan kreator yang Anda ikuti.</string>
+    <string name="messages_empty_cta">Pesan baru</string>
+    <string name="messages_new_chat_title">Pesan Baru</string>
+    <string name="messages_pick_user_hint">Cari username untuk berkirim pesan…</string>
+    <string name="chat_input_hint">Tulis pesan…</string>
+    <string name="chat_send">Kirim</string>
+    <string name="chat_attach_image">Lampirkan foto (maks 5 MB)</string>
+    <string name="chat_image_too_large">Ukuran foto melebihi batas 5 MB.</string>
+    <string name="chat_blocked_error">Anda tidak dapat mengirim pesan karena salah satu akun memblokir yang lain.</string>
+    <string name="chat_permission_denied">Pengguna ini tidak menerima pesan dari akun Anda.</string>
+    <string name="chat_rate_limited">Terlalu cepat! Maksimal 50 pesan per menit.</string>
+    <string name="chat_image_label">Foto</string>
+    <string name="chat_read_receipt">Dibaca</string>
+    <string name="chat_sent_receipt">Terkirim</string>
+
+    <!-- Blokir Pengguna -->
+    <string name="block_user">Blokir pengguna</string>
+    <string name="unblock_user">Buka blokir</string>
+    <string name="block_confirm_title">Blokir @%1$s?</string>
+    <string name="block_confirm_message">Anda tidak akan melihat video atau komentar mereka, dan kalian tidak bisa saling berkirim pesan atau mengikuti.</string>
+    <string name="unblock_confirm_title">Buka blokir @%1$s?</string>
+    <string name="unblock_confirm_message">Konten dan pesan dari pengguna ini akan tersedia kembali.</string>
+    <string name="user_blocked_success">Berhasil memblokir @%1$s</string>
+    <string name="user_unblocked_success">Blokir @%1$s dibuka</string>
+    <string name="blocked_users_title">Pengguna Diblokir</string>
+    <string name="blocked_users_empty">Anda belum memblokir siapa pun.</string>
+    <string name="profile_unavailable">Pengguna tidak tersedia</string>
+    <string name="profile_unavailable_desc">Profil ini tidak tersedia karena pemblokiran atau status akun.</string>
+
+    <!-- Laporan & Auto-Moderasi -->
+    <string name="report_title">Laporkan %1$s</string>
+    <string name="report_target_video">Video</string>
+    <string name="report_target_user">Profil Pengguna</string>
+    <string name="report_target_comment">Komentar</string>
+    <string name="report_target_message">Pesan</string>
+    <string name="report_reason_spam">Spam atau menyesatkan</string>
+    <string name="report_reason_harassment">Pelecehan atau perundungan</string>
+    <string name="report_reason_hate">Ujaran kebencian atau kekerasan</string>
+    <string name="report_reason_inappropriate">Konten tidak pantas atau berbahaya</string>
+    <string name="report_reason_copyright">Pelanggaran hak cipta</string>
+    <string name="report_reason_other">Lainnya</string>
+    <string name="report_submit">Kirim Laporan</string>
+    <string name="report_success">Laporan terkirim. Terima kasih telah menjaga keamanan MyShorts.</string>
+    <string name="report_rate_limit">Batas laporan harian tercapai (maks 10 laporan/hari).</string>
+    <string name="report_duplicate">Anda sudah melaporkan item ini.</string>
+    <string name="report_policy_note">Aturan komunitas: Video dengan 100 laporan dan profil dengan 200 laporan akan dihapus otomatis.</string>
+
+    <!-- Profil -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_edit">Edit profil</string>
+    <string name="profile_videos">Video</string>
+    <string name="profile_liked">Disukai</string>
+    <string name="profile_saved">Tersimpan</string>
+    <string name="profile_stat_videos">Video</string>
+    <string name="profile_stat_likes">Suka</string>
+    <string name="profile_stat_followers">Pengikut</string>
+    <string name="profile_stat_following">Mengikuti</string>
+    <string name="profile_empty_videos">Belum ada video yang diunggah.</string>
+    <string name="profile_empty_liked">Belum ada video yang disukai.</string>
+    <string name="profile_empty_saved">Belum ada video yang disimpan.</string>
+    <string name="profile_private_notice">Profil ini bersifat privat.</string>
+    <string name="profile_more_options">Opsi lainnya</string>
+    <string name="profile_share">Bagikan profil</string>
+    <string name="profile_delete_video">Hapus video</string>
+    <string name="profile_delete_video_confirm">Hapus video ini secara permanen?</string>
+    <string name="edit_profile_title">Edit Profil</string>
+    <string name="edit_profile_save">Simpan perubahan</string>
+    <string name="edit_profile_saved">Profil diperbarui</string>
+
+    <!-- Notifikasi -->
+    <string name="notifications_title">Notifikasi</string>
+    <string name="notifications_empty">Belum ada notifikasi.</string>
+    <string name="notifications_mark_read">Tandai semua dibaca</string>
+    <string name="notif_like">%1$s menyukai video Anda</string>
+    <string name="notif_comment">%1$s mengomentari video Anda</string>
+    <string name="notif_follow">%1$s mulai mengikuti Anda</string>
+    <string name="notif_message">Pesan baru dari %1$s</string>
+    <string name="notif_warning">Peringatan komunitas: konten Anda menerima laporan</string>
+
+    <!-- Pengaturan -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_section_preferences">Preferensi</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_indonesian">Bahasa Indonesia</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Terang</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_theme_system">Ikuti sistem</string>
+    <string name="settings_section_notifications">Notifikasi</string>
+    <string name="settings_notif_likes">Suka</string>
+    <string name="settings_notif_comments">Komentar</string>
+    <string name="settings_notif_follows">Pengikut baru</string>
+    <string name="settings_notif_messages">Pesan langsung</string>
+    <string name="settings_notif_moderation">Peringatan moderasi</string>
+    <string name="settings_section_privacy">Privasi &amp; Keamanan</string>
+    <string name="settings_private_profile">Profil privat</string>
+    <string name="settings_private_profile_desc">Hanya pengikut yang dapat melihat detail profil Anda</string>
+    <string name="settings_blocked_users">Pengguna diblokir</string>
+    <string name="settings_message_requests">Siapa yang dapat mengirim pesan</string>
+    <string name="settings_dm_everyone">Semua orang</string>
+    <string name="settings_dm_following">Yang Anda ikuti</string>
+    <string name="settings_dm_nobody">Tidak seorang pun</string>
+    <string name="settings_section_storage">Penyimpanan &amp; Info</string>
+    <string name="settings_clear_cache">Bersihkan cache</string>
+    <string name="settings_cache_cleared">Membersihkan %1$s cache</string>
+    <string name="settings_community_guidelines">Panduan Komunitas</string>
+    <string name="settings_about">Tentang MyShorts</string>
+
+    <!-- Tentang & Panduan -->
+    <string name="about_description">MyShorts adalah aplikasi berbagi video pendek ringan yang berjalan langsung di atas Firebase tanpa backend kustom.</string>
+    <string name="about_source_code">Repositori Open Source</string>
+    <string name="about_repo_url">https://github.com/zaiverid/myshorts</string>
+    <string name="about_license">Dilisensikan di bawah Lisensi MIT.</string>
+
+    <string name="guidelines_intro">Untuk menjaga MyShorts tetap aman dan nyaman, semua akun dan video tunduk pada aturan komunitas berikut:</string>
+    <string name="guidelines_rule_1_title">Hapus Otomatis Video (100 Laporan)</string>
+    <string name="guidelines_rule_1_desc">Setiap video yang menerima 100 laporan komunitas akan dihapus secara otomatis.</string>
+    <string name="guidelines_rule_2_title">Hapus Otomatis Akun (200 Laporan)</string>
+    <string name="guidelines_rule_2_desc">Setiap profil yang mencapai 200 laporan komunitas akan ditangguhkan dan dihapus secara otomatis.</string>
+    <string name="guidelines_rule_3_title">Batas Unggahan Ketat</string>
+    <string name="guidelines_rule_3_desc">Durasi video maksimal 3 menit dan ukuran maksimal 500 MB.</string>
+    <string name="guidelines_rule_4_title">Anti-Spam &amp; Saling Menghormati</string>
+    <string name="guidelines_rule_4_desc">Laporan dibatasi 10/hari per pengguna, dan pesan langsung dibatasi 50/menit. Pemblokiran berlaku dua arah di feed, komentar, profil, dan DM.</string>
+
+    <!-- Umum -->
+    <string name="cancel">Batal</string>
+    <string name="confirm">Konfirmasi</string>
+    <string name="retry">Coba lagi</string>
+    <string name="back">Kembali</string>
+    <string name="close">Tutup</string>
+    <string name="loading">Memuat…</string>
+    <string name="error_generic">Terjadi kesalahan. Silakan coba lagi.</string>
+    <string name="verified_badge">Kreator terverifikasi</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "MyShorts",
+  "description": "Short videos. Big moments. Short-form vertical video sharing app with Google Sign-In, direct messages, user blocking, and Firebase moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

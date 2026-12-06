@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Identity -->
+    <string name="app_name">MyShorts</string>
+    <string name="app_tagline">Short videos. Big moments.</string>
+    <string name="app_version">Version 1.0 Beta</string>
+
+    <!-- Auth & Onboarding -->
+    <string name="auth_title">Welcome to MyShorts</string>
+    <string name="auth_subtitle">Create, watch, and share short vertical videos up to 3 minutes.</string>
+    <string name="auth_sign_in_google">Continue with Google</string>
+    <string name="auth_checking_session">Signing you in…</string>
+    <string name="auth_google_only_note">Google account required. Returning users sign in automatically.</string>
+    <string name="auth_error_generic">Unable to sign in with Google. Please try again.</string>
+    <string name="auth_error_cancelled">Sign-in cancelled. Tap to try again.</string>
+    <string name="auth_error_suspended">Your account has been suspended due to community reports.</string>
+    <string name="auth_logout">Log out</string>
+    <string name="auth_logout_confirm">Log out of MyShorts?</string>
+
+    <string name="onboarding_title">Set up your profile</string>
+    <string name="onboarding_subtitle">Choose a unique username so creators and friends can find you.</string>
+    <string name="onboarding_username_label">Username</string>
+    <string name="onboarding_username_hint">e.g. creator_99</string>
+    <string name="onboarding_username_helper">3–20 characters: lowercase letters, numbers, or underscores.</string>
+    <string name="onboarding_bio_label">Bio (optional)</string>
+    <string name="onboarding_bio_hint">Tell people what you share…</string>
+    <string name="onboarding_pick_avatar">Choose profile photo</string>
+    <string name="onboarding_complete_cta">Start watching</string>
+    <string name="onboarding_username_taken">That username is already taken.</string>
+    <string name="onboarding_username_invalid">Username must be 3–20 chars (a–z, 0–9, _).</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_upload">Upload</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home Feed & Video Player -->
+    <string name="feed_tab_for_you">For You</string>
+    <string name="feed_tab_following">Following</string>
+    <string name="feed_empty_title">No shorts yet</string>
+    <string name="feed_empty_subtitle">Be the first to share a short video or follow creators.</string>
+    <string name="feed_following_empty_title">Your Following feed is quiet</string>
+    <string name="feed_following_empty_subtitle">Follow creators in For You or Search to see their videos here.</string>
+    <string name="feed_empty_cta">Upload a video</string>
+    <string name="feed_refresh">Refresh</string>
+    <string name="feed_sound_default">Original sound</string>
+    <string name="player_mute">Mute audio</string>
+    <string name="player_unmute">Unmute audio</string>
+    <string name="player_play_pause">Play or pause video</string>
+    <string name="player_error">Could not play this video.</string>
+    <string name="offline_banner">You are offline. Showing cached data.</string>
+
+    <!-- Video Actions -->
+    <string name="action_like">Like</string>
+    <string name="action_comment">Comment</string>
+    <string name="action_share">Share</string>
+    <string name="action_save">Save</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_report">Report</string>
+    <string name="action_follow">Follow</string>
+    <string name="action_following">Following</string>
+    <string name="action_message">Message</string>
+    <string name="share_video_text">Watch \"%1$s\" by @%2$s on MyShorts: %3$s</string>
+    <string name="share_link_copied">Video link copied</string>
+    <string name="share_profile_text">Check out @%1$s on MyShorts</string>
+
+    <!-- Upload Video -->
+    <string name="upload_title_screen">Upload Short</string>
+    <string name="upload_pick_video">Select video from device</string>
+    <string name="upload_change_video">Change video</string>
+    <string name="upload_rules_banner">Limits: Max 3 minutes (180s) and max 500 MB. Videos exceeding limits are rejected without compression.</string>
+    <string name="upload_field_title">Title</string>
+    <string name="upload_field_title_hint">Add a catchy title (max 100 chars)</string>
+    <string name="upload_field_description">Description</string>
+    <string name="upload_field_description_hint">Describe your video or add #hashtags (max 300 chars)</string>
+    <string name="upload_field_sound">Sound / Music (optional)</string>
+    <string name="upload_field_sound_hint">e.g. Lo-Fi Beat or Original sound</string>
+    <string name="upload_visibility_label">Visibility</string>
+    <string name="upload_visibility_public">Public</string>
+    <string name="upload_visibility_private">Private</string>
+    <string name="upload_submit">Publish Short</string>
+    <string name="upload_progress">Uploading… %1$d%%</string>
+    <string name="upload_success">Video published!</string>
+    <string name="upload_error_duration">Video exceeds the 3-minute (180s) limit (%1$ds).</string>
+    <string name="upload_error_size">Video exceeds the 500 MB size limit (%1$s).</string>
+    <string name="upload_error_empty_title">Please enter a video title.</string>
+    <string name="upload_error_no_video">Please select a video first.</string>
+    <string name="upload_error_storage">Upload failed. Check your connection and Firebase Storage configuration.</string>
+    <string name="upload_validating">Validating video &amp; generating thumbnail…</string>
+    <string name="upload_duration_info">Duration: %1$s • Size: %2$s</string>
+
+    <!-- Comments -->
+    <string name="comments_title">Comments (%1$s)</string>
+    <string name="comments_empty">No comments yet. Start the conversation.</string>
+    <string name="comments_hint">Add a comment (max 500 chars)…</string>
+    <string name="comments_reply_hint">Replying to @%1$s…</string>
+    <string name="comments_reply">Reply</string>
+    <string name="comments_cancel_reply">Cancel reply</string>
+    <string name="comments_delete">Delete</string>
+    <string name="comments_send">Send</string>
+    <string name="comments_deleted">Comment deleted</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search videos, #tags, or @users</string>
+    <string name="search_recent">Recent searches</string>
+    <string name="search_clear_recent">Clear all</string>
+    <string name="search_tab_videos">Videos</string>
+    <string name="search_tab_users">Users</string>
+    <string name="search_empty_title">Discover creators &amp; shorts</string>
+    <string name="search_empty_subtitle">Search by title, hashtag, or username.</string>
+    <string name="search_no_results">No matching results found.</string>
+
+    <!-- Direct Messages (DM) -->
+    <string name="messages_title">Messages</string>
+    <string name="messages_search_hint">Search conversations…</string>
+    <string name="messages_empty_title">No messages yet</string>
+    <string name="messages_empty_subtitle">Start a private chat with creators you follow.</string>
+    <string name="messages_empty_cta">New message</string>
+    <string name="messages_new_chat_title">New Message</string>
+    <string name="messages_pick_user_hint">Search username to message…</string>
+    <string name="chat_input_hint">Write a message…</string>
+    <string name="chat_send">Send</string>
+    <string name="chat_attach_image">Attach photo (max 5 MB)</string>
+    <string name="chat_image_too_large">Image exceeds the 5 MB limit.</string>
+    <string name="chat_blocked_error">You cannot send messages because one of you has blocked the other.</string>
+    <string name="chat_permission_denied">This user does not accept messages from your account.</string>
+    <string name="chat_rate_limited">Slow down! Max 50 messages per minute.</string>
+    <string name="chat_image_label">Photo</string>
+    <string name="chat_read_receipt">Read</string>
+    <string name="chat_sent_receipt">Sent</string>
+
+    <!-- Blocking -->
+    <string name="block_user">Block user</string>
+    <string name="unblock_user">Unblock</string>
+    <string name="block_confirm_title">Block @%1$s?</string>
+    <string name="block_confirm_message">You will not see their videos or comments, and neither of you will be able to message or follow each other.</string>
+    <string name="unblock_confirm_title">Unblock @%1$s?</string>
+    <string name="unblock_confirm_message">Their content and messages will become available again.</string>
+    <string name="user_blocked_success">Blocked @%1$s</string>
+    <string name="user_unblocked_success">Unblocked @%1$s</string>
+    <string name="blocked_users_title">Blocked Users</string>
+    <string name="blocked_users_empty">You have not blocked any users.</string>
+    <string name="profile_unavailable">User not available</string>
+    <string name="profile_unavailable_desc">This profile is unavailable because of blocking or account status.</string>
+
+    <!-- Reports & Auto-Moderation -->
+    <string name="report_title">Report %1$s</string>
+    <string name="report_target_video">Video</string>
+    <string name="report_target_user">User Profile</string>
+    <string name="report_target_comment">Comment</string>
+    <string name="report_target_message">Message</string>
+    <string name="report_reason_spam">Spam or misleading</string>
+    <string name="report_reason_harassment">Harassment or bullying</string>
+    <string name="report_reason_hate">Hate speech or violence</string>
+    <string name="report_reason_inappropriate">Inappropriate or unsafe content</string>
+    <string name="report_reason_copyright">Copyright violation</string>
+    <string name="report_reason_other">Other</string>
+    <string name="report_submit">Submit Report</string>
+    <string name="report_success">Report submitted. Thank you for keeping MyShorts safe.</string>
+    <string name="report_rate_limit">Daily report limit reached (max 10 reports/day).</string>
+    <string name="report_duplicate">You have already reported this item.</string>
+    <string name="report_policy_note">Community rule: Videos with 100 reports and profiles with 200 reports are automatically removed.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_edit">Edit profile</string>
+    <string name="profile_videos">Videos</string>
+    <string name="profile_liked">Liked</string>
+    <string name="profile_saved">Saved</string>
+    <string name="profile_stat_videos">Videos</string>
+    <string name="profile_stat_likes">Likes</string>
+    <string name="profile_stat_followers">Followers</string>
+    <string name="profile_stat_following">Following</string>
+    <string name="profile_empty_videos">No videos uploaded yet.</string>
+    <string name="profile_empty_liked">No liked videos yet.</string>
+    <string name="profile_empty_saved">No saved videos yet.</string>
+    <string name="profile_private_notice">This profile is private.</string>
+    <string name="profile_more_options">More options</string>
+    <string name="profile_share">Share profile</string>
+    <string name="profile_delete_video">Delete video</string>
+    <string name="profile_delete_video_confirm">Delete this video permanently?</string>
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="edit_profile_save">Save changes</string>
+    <string name="edit_profile_saved">Profile updated</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_empty">No notifications yet.</string>
+    <string name="notifications_mark_read">Mark all read</string>
+    <string name="notif_like">%1$s liked your video</string>
+    <string name="notif_comment">%1$s commented on your video</string>
+    <string name="notif_follow">%1$s started following you</string>
+    <string name="notif_message">New message from %1$s</string>
+    <string name="notif_warning">Community warning: your content received reports</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_preferences">Preferences</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_indonesian">Bahasa Indonesia</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="settings_notif_likes">Likes</string>
+    <string name="settings_notif_comments">Comments</string>
+    <string name="settings_notif_follows">New followers</string>
+    <string name="settings_notif_messages">Direct messages</string>
+    <string name="settings_notif_moderation">Moderation alerts</string>
+    <string name="settings_section_privacy">Privacy &amp; Safety</string>
+    <string name="settings_private_profile">Private profile</string>
+    <string name="settings_private_profile_desc">Only approved or visible followers can view your profile details</string>
+    <string name="settings_blocked_users">Blocked users</string>
+    <string name="settings_message_requests">Who can message you</string>
+    <string name="settings_dm_everyone">Everyone</string>
+    <string name="settings_dm_following">People you follow</string>
+    <string name="settings_dm_nobody">Nobody</string>
+    <string name="settings_section_storage">Storage &amp; Info</string>
+    <string name="settings_clear_cache">Clear cache</string>
+    <string name="settings_cache_cleared">Cleared %1$s of cache</string>
+    <string name="settings_community_guidelines">Community Guidelines</string>
+    <string name="settings_about">About MyShorts</string>
+
+    <!-- About & Guidelines -->
+    <string name="about_description">MyShorts is a lightweight short-video sharing app powered directly by Firebase without a custom backend.</string>
+    <string name="about_source_code">Open Source Repository</string>
+    <string name="about_repo_url">https://github.com/zaiverid/myshorts</string>
+    <string name="about_license">Licensed under the MIT License.</string>
+
+    <string name="guidelines_intro">To keep MyShorts safe and welcoming, all accounts and videos are subject to these community rules:</string>
+    <string name="guidelines_rule_1_title">100-Report Video Auto-Removal</string>
+    <string name="guidelines_rule_1_desc">Any video that receives 100 community reports is automatically removed.</string>
+    <string name="guidelines_rule_2_title">200-Report Account Auto-Removal</string>
+    <string name="guidelines_rule_2_desc">Any profile that reaches 200 community reports is automatically suspended and removed.</string>
+    <string name="guidelines_rule_3_title">Strict Upload Limits</string>
+    <string name="guidelines_rule_3_desc">Videos must be 3 minutes or shorter and 500 MB or smaller.</string>
+    <string name="guidelines_rule_4_title">Anti-Spam &amp; Respect</string>
+    <string name="guidelines_rule_4_desc">Reports are limited to 10/day per user, and direct messages are limited to 50/minute. Blocking is mutual across feeds, comments, profiles, and DM.</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="retry">Retry</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="loading">Loading…</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="verified_badge">Verified creator</string>
+</resources>
